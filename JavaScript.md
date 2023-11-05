@@ -1,0 +1,6 @@
+JavaScript is een veelgebruikte [scripttaal](https://nl.wikipedia.org/wiki/Scripttaal) om [webpagina](https://nl.wikipedia.org/wiki/Webpagina)'s interactief te maken en [webapplicaties](https://nl.wikipedia.org/wiki/Webapplicatie) te ontwikkelen. Naast [HTML](https://nl.wikipedia.org/wiki/HyperText_Markup_Language) en [CSS](https://nl.wikipedia.org/wiki/Cascading_Style_Sheets) is JavaScript een van de kerntechnologieën van het [wereldwijde web](https://nl.wikipedia.org/wiki/Wereldwijde_web).
+
+Geschiedenis
+De eerste versie van JavaScript werd in 1995 ontwikkeld door [Brendan Eich](https://nl.wikipedia.org/w/index.php?title=Brendan_Eich&action=edit&redlink=1) van [Netscape Communications Corporation](https://nl.wikipedia.org/wiki/Netscape_Communications_Corporation) voor gebruik in [Netscape Navigator](https://nl.wikipedia.org/wiki/Netscape_Navigator). Aanvankelijk was de naam Mocha en vervolgens LiveScript. De taal werd hernoemd tot JavaScript in de tijd dat in de Netscape-browser ook ondersteuning voor [Java-applets](https://nl.wikipedia.org/wiki/Java-applet) werd ingebouwd.
+
+Met de introductie van JavaScript ontstonden de eerste mogelijkheden om webpagina's interactief te maken. Dit werd later [Dynamic HTML](https://nl.wikipedia.org/wiki/Dynamic_HTML) genoemd.
